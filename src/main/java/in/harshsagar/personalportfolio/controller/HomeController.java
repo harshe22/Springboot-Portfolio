@@ -1,4 +1,4 @@
-package in.ayushraj.personalportfolio.controller;
+package in.harshsagar.personalportfolio.controller;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.RequestMapping;
